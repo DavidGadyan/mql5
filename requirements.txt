@@ -1,0 +1,4 @@
+pandas>=2.0.0
+numpy>=1.24.0
+# Optional live-trading dependency on supported platforms:
+# MetaTrader5
